@@ -1,4 +1,4 @@
-Hi, I'm Ajit Amit Nath 👋
+Hi, I'm Ajit Nath 👋
 
 Data Management · Analytics · Automation · Application Development
 
